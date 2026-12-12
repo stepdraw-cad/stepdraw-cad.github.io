@@ -1,36 +1,35 @@
 // StepDraw CAD – Shop-Einstellungen der Website (Kauflinks, Rabattcode, Download)
-// Kauflinks aus Lemon Squeezy (Produkt → Variante → "Share" → Checkout-Link) hier eintragen.
+// Kauflinks aus Polar (polar.sh → Products → Checkout Links). Je Produktfamilie ein Link; dort wählt der
+// Kunde Monatsabo, Jahresabo oder Kauf. Angelegt mit tools/polar_einrichten.py (privates Repository).
 const SHOP = {
   // Offene Beta: Preise sichtbar, Vorabkauf aktiv. Die Kaufknöpfe werden erst klickbar,
   // wenn der Kunde die Beta-Hinweise per Häkchen bestätigt hat (#beta-ok).
   sale: true,                        // false = Preise ausblenden, keine Kaufknöpfe
   checkout: false,                   // false = Preise sichtbar, aber noch kein Kauf ("In Kürze erhältlich");
-                                     // true erst nach Steuernummer + Lemon Squeezy im Live-Modus (Live-Links eintragen!)
-  founderCode: "GRUENDER25",         // Rabattcode aus Lemon Squeezy (Gründerpreis −25 %); "" = keiner
+                                     // true erst, wenn Polar das Konto freigegeben hat (kein Testmodus mehr)
+  founderCode: "GRUENDER25",         // Rabattcode in Polar (Gründerpreis −25 %, nur StepDraw CAD); "" = keiner
+  founderFor: ["monthly", "yearly", "perpetual"],   // nur bei diesen Knöpfen wird der Code mitgegeben
   buy: {
-    // Hauptprogramm StepDraw CAD: ein Link, dort wählt der Kunde Monatsabo, Jahresabo oder Kauf
-    monthly:   "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/3663125f-5626-4e9b-aad5-604528ef9158",
-    yearly:    "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/3663125f-5626-4e9b-aad5-604528ef9158",
-    perpetual: "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/3663125f-5626-4e9b-aad5-604528ef9158",
-    // Zusatzmodule: Checkout-Link je Produkt (dort wählt der Kunde Kauf, Monats- oder Jahresabo);
-    // ein Link je Variante geht auch
-    pp_kauf:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/d48ed219-fc1a-4698-adcc-9b92cc1e3047",   // Prüfplan & Erstbemusterung
-    pp_monat: "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/d48ed219-fc1a-4698-adcc-9b92cc1e3047",
-    pp_jahr:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/d48ed219-fc1a-4698-adcc-9b92cc1e3047",
-    kk_kauf:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/46dd053b-dc4c-4b54-902d-307f1744c9fb",   // Angebotskalkulation – Kauf
-    kk_monat: "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/46dd053b-dc4c-4b54-902d-307f1744c9fb",   // Angebotskalkulation – Monatsabo
-    kk_jahr:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/46dd053b-dc4c-4b54-902d-307f1744c9fb",   // Angebotskalkulation – Jahresabo
-    paket_kauf:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/aa21e828-4994-4190-9c19-81cf0967fdaa",   // Duo-Paket Prüfplan + Kalkulation
-    paket_monat: "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/aa21e828-4994-4190-9c19-81cf0967fdaa",
-    paket_jahr:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/aa21e828-4994-4190-9c19-81cf0967fdaa",
-    // Werkstatt & Fertigungsplanung und Komplettpaket (alle drei Module): Links eintragen, sobald die Produkte
-    // in Lemon Squeezy angelegt sind. Leer = Knopf zeigt „In Kürze erhältlich“.
-    ws_kauf:  "",
-    ws_monat: "",
-    ws_jahr:  "",
-    komplett_kauf:  "",
-    komplett_monat: "",
-    komplett_jahr:  "",
+    // Hauptprogramm StepDraw CAD
+    monthly:   "https://buy.polar.sh/polar_cl_lZodqmRpJw4Es8DhSWRcA9PnGeaMZ7MHyxzk531ADRI",
+    yearly:    "https://buy.polar.sh/polar_cl_lZodqmRpJw4Es8DhSWRcA9PnGeaMZ7MHyxzk531ADRI",
+    perpetual: "https://buy.polar.sh/polar_cl_lZodqmRpJw4Es8DhSWRcA9PnGeaMZ7MHyxzk531ADRI",
+    // Zusatzmodule und Pakete
+    pp_kauf:  "https://buy.polar.sh/polar_cl_cB7JQMjZOP9zqXGshRI0dudTJxhkesmw14S4222Gefq",   // Prüfplan & Erstbemusterung
+    pp_monat: "https://buy.polar.sh/polar_cl_cB7JQMjZOP9zqXGshRI0dudTJxhkesmw14S4222Gefq",
+    pp_jahr:  "https://buy.polar.sh/polar_cl_cB7JQMjZOP9zqXGshRI0dudTJxhkesmw14S4222Gefq",
+    kk_kauf:  "https://buy.polar.sh/polar_cl_sPzgmN7twi5UMNbkNAYsTg9IdYAvIpwdHDU8u1PdIHA",   // Angebotskalkulation
+    kk_monat: "https://buy.polar.sh/polar_cl_sPzgmN7twi5UMNbkNAYsTg9IdYAvIpwdHDU8u1PdIHA",
+    kk_jahr:  "https://buy.polar.sh/polar_cl_sPzgmN7twi5UMNbkNAYsTg9IdYAvIpwdHDU8u1PdIHA",
+    paket_kauf:  "https://buy.polar.sh/polar_cl_afZrDaK1uE9IDRabRWXfXzB1rBqjL9rILaVIX2CajjI",   // Duo-Paket Prüfplan + Kalkulation
+    paket_monat: "https://buy.polar.sh/polar_cl_afZrDaK1uE9IDRabRWXfXzB1rBqjL9rILaVIX2CajjI",
+    paket_jahr:  "https://buy.polar.sh/polar_cl_afZrDaK1uE9IDRabRWXfXzB1rBqjL9rILaVIX2CajjI",
+    ws_kauf:  "https://buy.polar.sh/polar_cl_JEiyaTELOxaSiEtvGo7Tj2F4vUggJ7HWJqQxa4SV4bO",   // Werkstatt & Fertigungsplanung
+    ws_monat: "https://buy.polar.sh/polar_cl_JEiyaTELOxaSiEtvGo7Tj2F4vUggJ7HWJqQxa4SV4bO",
+    ws_jahr:  "https://buy.polar.sh/polar_cl_JEiyaTELOxaSiEtvGo7Tj2F4vUggJ7HWJqQxa4SV4bO",
+    komplett_kauf:  "https://buy.polar.sh/polar_cl_urTOyLYRi0dDo4VDROWDj61wxQuYyuTFNC3lv4FKHJ2",   // Komplettpaket
+    komplett_monat: "https://buy.polar.sh/polar_cl_urTOyLYRi0dDo4VDROWDj61wxQuYyuTFNC3lv4FKHJ2",
+    komplett_jahr:  "https://buy.polar.sh/polar_cl_urTOyLYRi0dDo4VDROWDj61wxQuYyuTFNC3lv4FKHJ2",
   },
   download: "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/latest/download/StepDraw-Setup.exe",
   store: "",                         // Link zum Microsoft-Store-Eintrag
@@ -42,9 +41,9 @@ const SHOP = {
   if (live) document.documentElement.classList.add("live");   // Preise einblenden
   const checkout = live && SHOP.checkout;
   document.documentElement.classList.add(checkout ? "checkout" : "precheckout");
-  const withCode = url => {
-    if (!url || !SHOP.founderCode) return url;
-    return url + (url.includes("?") ? "&" : "?") + "checkout[discount_code]=" + encodeURIComponent(SHOP.founderCode);
+  const withCode = (url, which) => {
+    if (!url || !SHOP.founderCode || !(SHOP.founderFor || []).includes(which)) return url;
+    return url + (url.includes("?") ? "&" : "?") + "discount_code=" + encodeURIComponent(SHOP.founderCode);
   };
   const ok = document.getElementById("beta-ok");
   const big = [...document.querySelectorAll("[data-buy]")];
@@ -54,7 +53,7 @@ const SHOP = {
     big.forEach(a => {
       const url = SHOP.buy[a.dataset.buy];
       if (on && url) {
-        a.href = withCode(url);
+        a.href = withCode(url, a.dataset.buy);
         a.classList.remove("disabled");
         a.classList.add("btn-primary");
         a.removeAttribute("aria-disabled");
@@ -70,7 +69,7 @@ const SHOP = {
     });
     small.forEach(a => {
       const url = SHOP.buy[a.dataset.buySmall];
-      if (on && url) { a.href = withCode(url); a.classList.remove("disabled"); a.removeAttribute("aria-disabled"); }
+      if (on && url) { a.href = withCode(url, a.dataset.buySmall); a.classList.remove("disabled"); a.removeAttribute("aria-disabled"); }
       else { a.removeAttribute("href"); a.classList.add("disabled"); a.setAttribute("aria-disabled", "true"); }
     });
   }
