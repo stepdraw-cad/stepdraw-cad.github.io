@@ -65,6 +65,7 @@
   <p class="sub">The most important additions of recent versions – all based on feedback from the shop floor.</p>
   <div class="features news">
     <div class="feature"><span class="badge">Add-on</span><h3>Shop floor &amp; production planning</h3><p>Machines, schedule and a real delivery date – reporting from a tablet via QR code or NFC, on your own company network without internet. <a href="#werkstatt">Learn more</a></p></div>
+    <div class="feature"><span class="badge">from 0.1.36</span><h3>Team, holidays &amp; NFC check-in</h3><p>Who does what, who is in: holidays and absences feed into planning, and each person’s workload is visible at a glance. Check in at the workplace with a phone or NFC tag – with privacy built in. <a href="#werkstatt">Learn more</a></p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Inspection plan from a PDF drawing</h3><p>Drop a customer drawing (PDF) in: dimensions, tolerances, fits and threads are recognised and numbered. Scanned drawings too (offline text recognition). Uncertain spots are marked yellow – add missing ones by drawing a frame.</p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Quotation from a PDF drawing</h3><p>Even without a 3D model: the part envelope is suggested from the drawing, holes, threads and tight tolerances are counted – then on to quotation costing.</p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Measurement sheet for production</h3><p>Columns created automatically from lot size and inspection frequency, references M1, M2 … to the drawing, gauge and gauge number, date and inspector per measurement.</p></div>
@@ -234,7 +235,7 @@
   </div>
 
   <div class="module split" id="pdf-inspection">
-    <img width="1600" height="882" src="../assets/pdf_pruefplan.jpg" alt="Inspection plan from a PDF drawing: recognised dimensions marked green and numbered" loading="lazy">
+    <img width="1600" height="824" src="../assets/pdf_pruefplan.jpg" alt="Inspection plan from a PDF drawing: recognised dimensions marked green and numbered" loading="lazy">
     <div>
       <h3>Inspection plan from a PDF drawing <span class="badge">new</span></h3>
       <p class="sub left">For drawings that do not come from StepDraw – from a customer, for example. No 3D model needed.</p>
@@ -275,7 +276,7 @@
   </div>
 
   <div class="module split" id="werkstatt">
-    <img width="1700" height="900" src="../assets/modul_werkstatt_en.jpg" alt="Shop floor display with machines and a fault, next to it the shop floor app on a phone" loading="lazy">
+    <img width="1700" height="900" src="../assets/modul_werkstatt_en.jpg" alt="“Team” tab with workload per person and day, holidays and training; next to it the shop floor app on a phone showing who is at the machine" loading="lazy">
     <div>
       <h3>Shop floor &amp; production planning <span class="badge">new</span></h3>
       <p class="sub left">From quotation to feedback from the shop floor: machines with hourly rate and capacity, a schedule with a real delivery date, and reporting from a tablet or phone – on your own company network, without internet and without a cloud.</p>
@@ -285,12 +286,21 @@
         <li>QR code or NFC sticker on the machine: setup, start, pause, fault and done are reported on the tablet with one tap.</li>
         <li>Planned-vs-actual and key figures show where time goes. The real times feed into your next costing.</li>
       </ol>
+      <p class="keys-head">New from version 0.1.36: team and check-in at the workplace</p>
+      <div class="keys">
+        <div class="key"><b>Who does what</b><span>An assignee per operation, working hours and qualifications per person. Holidays and absences move the delivery date automatically.</span></div>
+        <div class="key"><b>Workload at a glance</b><span>Per person and day: green up to the target, orange above, red over 100 %. “Distribute tasks” evens it out.</span></div>
+        <div class="key"><b>Check in via NFC</b><span>Tap the label with a phone or hold a key-fob tag to the reader – moving to another workplace checks you out at the old one automatically.</span></div>
+        <div class="key"><b>Privacy built in</b><span>Operators only see their own data, the team board never shows reasons, there is no movement history – everything stays on your own network.</span></div>
+      </div>
       <ul class="checks">
         <li><b>Your own network:</b> the PC running StepDraw is the server, tablets and phones connect over Wi-Fi in the browser – no app to install, no cost per tablet or machine</li>
         <li>Job folder per order: drawing, 3D view, part data, photos and notes; job traveller with QR code</li>
         <li>Enter measurements per part right at the machine – green/red against the limits – and copy them into the inspection report and measurement sheet with one click (with the Inspection plan add-on)</li>
         <li>Logins with roles (admin, operator, display only) and PIN, restricted to individual areas if needed</li>
         <li>Shop floor display for a large monitor, key figures with your own targets, Excel evaluation</li>
+        <li><b>Team board</b> for a workshop monitor – like a notice board: who is working on what, notices with an expiry date; initials only if you prefer (from 0.1.36)</li>
+        <li>Request holiday, training or a day off on the tablet – approve or decline with one click on the PC (from 0.1.36)</li>
         <li>No Wi-Fi at the machine? Reports are kept on the tablet and sent later with the correct time</li>
         <li>Daily backup; the data can also live in a shared network folder</li>
       </ul>
@@ -312,6 +322,10 @@
       <p>Yes, monthly and yearly subscriptions can be cancelled at the end of the term. The module is then locked again; your drawings and projects are kept.</p></details>
     <details><summary>Does the shop floor module need internet?</summary>
       <p>No. Tablets and phones connect over your own Wi-Fi directly to the PC running StepDraw – the data stays in your company. Only updates and licence activation need internet once. Any tablet or phone with a browser will do; the program prints QR labels itself, NFC stickers cost a few cents.</p></details>
+    <details><summary>Who can see absences and workload?</summary>
+      <p>Only the admin on the PC. Operators only see their own tasks, absences and requests on the tablet. The shop floor display and team board show neither absence reasons nor workload; “not here today” only appears if you switch it on. Checking in via NFC stores only the current workplace, no history – after 14 hours you count as checked out automatically. As this concerns attendance, inform your staff (and works council) beforehand.</p></details>
+    <details><summary>Which NFC hardware do I need?</summary>
+      <p>For phones, NFC stickers on the machine are enough: write the address from the machine label onto the sticker with a free NFC app. For key-fob tags, a simple USB NFC reader at the station that types the number like a keyboard will do. StepDraw stores only a check value of the tag, not the number itself.</p></details>
     <details><summary>How many tablets and employees can I connect?</summary>
       <p>As many as you like – no extra charge per device, machine or login. The licence applies to the PC on which the shop floor module runs.</p></details>
   </div>
@@ -345,7 +359,7 @@
       <h3>Shop floor &amp; production planning</h3>
       <div class="amount">€699 <small>net, one-time</small></div>
       <div class="gross">€831.81 incl. 19&nbsp;% VAT · or €29/month or €290/year net</div>
-      <ul><li>Machines, schedule and delivery date</li><li>Tablet reporting (QR code/NFC) on your own network</li><li>Job folder with 3D view, shop floor display</li><li>Planned vs. actual, key figures, Excel – any number of tablets</li></ul>
+      <ul><li>Machines, schedule and delivery date</li><li>Tablet reporting (QR code/NFC) on your own network</li><li>Job folder with 3D view, shop floor display</li><li>Planned vs. actual, key figures, Excel – any number of tablets</li><li>Team: holidays, workload, NFC check-in (from 0.1.36)</li></ul>
       <a class="btn disabled" aria-disabled="true" data-buy="ws_kauf">Buy early</a>
       <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="ws_monat">Monthly</a> · <a class="disabled" aria-disabled="true" data-buy-small="ws_jahr">Yearly</a></div>
     </div>

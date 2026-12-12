@@ -65,6 +65,7 @@
   <p class="sub">Die wichtigsten Neuerungen der letzten Versionen – alle aus Rückmeldungen aus der Praxis.</p>
   <div class="features news">
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Werkstatt &amp; Fertigungsplanung</h3><p>Maschinen, Plan und echter Liefertermin – Rückmeldung per Tablet über QR-Code oder NFC, im eigenen Firmennetz ohne Internet. <a href="#werkstatt">Mehr erfahren</a></p></div>
+    <div class="feature"><span class="badge">ab 0.1.36</span><h3>Team, Urlaub &amp; Einbuchen per NFC</h3><p>Wer macht was, wer ist da: Urlaub und Fehltage fließen in die Planung, die Auslastung je Person ist auf einen Blick sichtbar. Einbuchen am Platz per Handy oder NFC-Anhänger – mit eingebautem Datenschutz. <a href="#werkstatt">Mehr erfahren</a></p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Prüfplan aus PDF-Zeichnung</h3><p>Kundenzeichnung als PDF hineinziehen: Maße, Toleranzen, Passungen und Gewinde werden erkannt und nummeriert. Auch eingescannte Zeichnungen (Texterkennung offline). Unsichere Stellen sind gelb markiert – nachtragen per Rahmen.</p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Angebot aus PDF-Zeichnung</h3><p>Auch ohne 3D-Modell: Außenmaße werden aus der Zeichnung vorgeschlagen, Bohrungen, Gewinde und enge Toleranzen gezählt – weiter in der Angebotskalkulation.</p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Messwerteblatt für die Fertigung</h3><p>Spalten automatisch aus Losgröße und Prüfhäufigkeit, Bezug M1, M2 … zur Zeichnung, Prüfmittel und Prüfmittel-Nr., Datum und Prüfer je Messung.</p></div>
@@ -233,7 +234,7 @@
   </div>
 
   <div class="module split" id="pdf-pruefplan">
-    <img width="1600" height="882" src="assets/pdf_pruefplan.jpg" alt="Prüfplan aus einer PDF-Zeichnung: erkannte Maße grün markiert und nummeriert" loading="lazy">
+    <img width="1600" height="824" src="assets/pdf_pruefplan.jpg" alt="Prüfplan aus einer PDF-Zeichnung: erkannte Maße grün markiert und nummeriert" loading="lazy">
     <div>
       <h3>Prüfplan aus PDF-Zeichnung <span class="badge">neu</span></h3>
       <p class="sub left">Für Zeichnungen, die nicht aus StepDraw stammen – etwa vom Kunden. Kein 3D-Modell nötig.</p>
@@ -274,7 +275,7 @@
   </div>
 
   <div class="module split" id="werkstatt">
-    <img width="1700" height="900" src="assets/modul_werkstatt_de.jpg" alt="Hallenbildschirm mit Maschinen und Störung, daneben die Werkstatt-App auf dem Handy" loading="lazy">
+    <img width="1700" height="900" src="assets/modul_werkstatt_de.jpg" alt="Reiter „Team“ mit Auslastung je Person und Tag, Urlaub und Schulung; daneben die Werkstatt-App am Handy mit „Am Platz“" loading="lazy">
     <div>
       <h3>Werkstatt &amp; Fertigungsplanung <span class="badge">neu</span></h3>
       <p class="sub left">Vom Angebot bis zur Rückmeldung aus der Halle: Maschinen mit Stundensatz und Kapazität, ein Plan mit echtem Liefertermin und Rückmeldung per Tablet oder Handy – im eigenen Firmennetz, ohne Internet und ohne Cloud.</p>
@@ -284,12 +285,21 @@
         <li>QR-Code oder NFC-Aufkleber an die Maschine: Am Tablet werden Rüsten, Start, Pause, Störung und Fertig mit einem Tipp gemeldet.</li>
         <li>Soll-Ist-Vergleich und Kennzahlen zeigen, wo Zeit bleibt. Die echten Zeiten fließen in Ihre nächste Kalkulation.</li>
       </ol>
+      <p class="keys-head">Neu ab Version 0.1.36: Team und Einbuchen am Platz</p>
+      <div class="keys">
+        <div class="key"><b>Wer macht was</b><span>Zuständige je Arbeitsgang, Arbeitszeit und Qualifikation je Person. Urlaub und Fehltage verschieben den Liefertermin automatisch.</span></div>
+        <div class="key"><b>Auslastung auf einen Blick</b><span>Je Person und Tag: grün bis zum Richtwert, orange darüber, rot über 100 %. „Aufgaben verteilen“ gleicht aus.</span></div>
+        <div class="key"><b>Einbuchen per NFC</b><span>Etikett mit dem Handy antippen oder Schlüsselanhänger an den Leser halten – wer den Platz wechselt, wird am alten automatisch ausgebucht.</span></div>
+        <div class="key"><b>Datenschutz eingebaut</b><span>Werker sehen nur ihre eigenen Daten, auf der Teamtafel stehen nie Gründe, es gibt keinen Bewegungsverlauf – alles bleibt im eigenen Netz.</span></div>
+      </div>
       <ul class="checks">
         <li><b>Eigenes Netz:</b> Der PC mit StepDraw ist der Server, Tablets und Handys verbinden sich per WLAN mit dem Browser – keine App-Installation, keine Kosten je Tablet oder Maschine</li>
         <li>Arbeitsmappe je Auftrag: Zeichnung, 3D-Ansicht, Teiledaten, Fotos und Notizen; Auftragsbegleitschein mit QR-Code</li>
         <li>Messwerte je Teil direkt an der Maschine eintragen – grün/rot nach Grenzmaß – und mit einem Klick in Prüfbericht und Messwerteblatt übernehmen (mit Zusatzmodul Prüfplan)</li>
         <li>Zugänge mit Rollen (Admin, Werker, Nur Anzeige) und PIN, auf einzelne Bereiche beschränkbar</li>
         <li>Hallenbildschirm für einen großen Monitor, Kennzahlen mit eigenen Richtwerten, Auswertung als Excel</li>
+        <li><b>Teamtafel</b> für den Monitor in der Werkstatt – wie ein Aushang: wer gerade woran arbeitet, Mitteilungen mit Ablaufdatum; wahlweise nur Kürzel (ab 0.1.36)</li>
+        <li>Urlaub, Schulung oder freien Tag am Tablet beantragen – genehmigen oder ablehnen mit einem Klick am PC (ab 0.1.36)</li>
         <li>Kein WLAN an der Maschine? Meldungen werden auf dem Tablet gemerkt und mit der richtigen Uhrzeit nachgereicht</li>
         <li>Tägliche Sicherung; die Daten können auch in einem gemeinsamen Netzordner liegen</li>
       </ul>
@@ -311,6 +321,10 @@
       <p>Ja, Monats- und Jahresabos sind zum Ende der Laufzeit kündbar. Danach ist das Modul wieder gesperrt; Ihre Zeichnungen und Projekte bleiben erhalten.</p></details>
     <details><summary>Braucht die Werkstatt Internet?</summary>
       <p>Nein. Tablets und Handys verbinden sich über Ihr eigenes WLAN direkt mit dem PC, auf dem StepDraw läuft – die Daten bleiben in Ihrem Betrieb. Nur Updates und die Freischaltung der Lizenz brauchen einmal Internet. Ein beliebiges Tablet oder Handy mit Browser genügt; QR-Etiketten druckt das Programm selbst, NFC-Aufkleber kosten wenige Cent.</p></details>
+    <details><summary>Wer sieht Abwesenheiten und Auslastung?</summary>
+      <p>Nur der Admin am PC. Werker sehen am Tablet ausschließlich ihre eigenen Aufgaben, Abwesenheiten und Anträge. Hallenbildschirm und Teamtafel zeigen weder Abwesenheitsgründe noch Auslastung; „heute nicht da“ erscheint nur, wenn Sie es einschalten. Beim Einbuchen per NFC wird nur der aktuelle Platz gespeichert, kein Verlauf – nach 14 Stunden gilt man automatisch als ausgebucht. Da es um Anwesenheit geht: Betriebsrat bzw. Mitarbeitende vorher informieren.</p></details>
+    <details><summary>Welche NFC-Technik brauche ich?</summary>
+      <p>Für das Handy genügen NFC-Aufkleber an der Maschine: Die Adresse vom Maschinen-Etikett schreiben Sie mit einer kostenlosen NFC-App auf den Aufkleber. Für Schlüsselanhänger reicht ein einfacher USB-NFC-Leser an der Station, der die Nummer wie eine Tastatur eintippt. Vom Anhänger speichert StepDraw nur einen Prüfwert, nicht die Nummer selbst.</p></details>
     <details><summary>Wie viele Tablets und Mitarbeiter kann ich anbinden?</summary>
       <p>So viele Sie möchten – ohne Aufpreis je Gerät, Maschine oder Zugang. Die Lizenz gilt für den PC, auf dem die Werkstatt läuft.</p></details>
   </div>
@@ -344,7 +358,7 @@
       <h3>Werkstatt &amp; Fertigungsplanung</h3>
       <div class="amount">699 € <small>netto einmalig</small></div>
       <div class="gross">831,81 € inkl. 19&nbsp;% MwSt. · oder 29 €/Monat bzw. 290 €/Jahr netto</div>
-      <ul><li>Maschinen, Plan und Liefertermin</li><li>Rückmeldung per Tablet (QR-Code/NFC) im eigenen Netz</li><li>Arbeitsmappe mit 3D-Ansicht, Hallenbildschirm</li><li>Soll-Ist, Kennzahlen, Excel – beliebig viele Tablets</li></ul>
+      <ul><li>Maschinen, Plan und Liefertermin</li><li>Rückmeldung per Tablet (QR-Code/NFC) im eigenen Netz</li><li>Arbeitsmappe mit 3D-Ansicht, Hallenbildschirm</li><li>Soll-Ist, Kennzahlen, Excel – beliebig viele Tablets</li><li>Team: Urlaub, Auslastung, Einbuchen per NFC (ab 0.1.36)</li></ul>
       <a class="btn disabled" aria-disabled="true" data-buy="ws_kauf">Vorab kaufen</a>
       <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="ws_monat">Monatsabo</a> · <a class="disabled" aria-disabled="true" data-buy-small="ws_jahr">Jahresabo</a></div>
     </div>

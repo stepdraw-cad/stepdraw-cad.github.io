@@ -360,3 +360,10 @@ html.live #zusatzmodule .prices.after-launch { grid-template-columns: repeat(6, 
 .foot-guides { flex-basis: 100%; padding-bottom: .9rem; border-bottom: 1px solid rgba(255, 255, 255, .12); }
 .foot-guides a { margin: 0 0 0 1rem; display: inline-block; }
 @media (max-width: 520px) { .guide .cta .btn { width: 100%; } .btn-line { margin: .6rem 0 0; } }
+
+/* Kernpunkte (z. B. Werkstatt: Team & NFC) */
+.keys { display: grid; grid-template-columns: 1fr; gap: .6rem; margin: 1.1rem 0 .4rem; }
+.keys .key { padding: .9rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-soft); }
+.keys .key b { display: block; color: var(--navy); font-weight: 650; margin-bottom: .2rem; }
+.keys .key span { color: var(--muted); font-size: .9375rem; line-height: 1.45; }
+.keys-head { margin: 1.4rem 0 0; font-weight: 650; color: var(--navy); }
