@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StepDraw CAD – Manufacturing drawings from STEP files</title>
-<meta name="description" content="StepDraw CAD automatically creates standard-compliant manufacturing drawings from STEP files – dimensioned, with sections and detail views – as PDF and DXF. Plus inspection plans, measurement sheets and quotations, also from existing PDF drawings.">
+<meta name="description" content="StepDraw CAD automatically creates standard-compliant manufacturing drawings from STEP files – dimensioned, with sections and detail views – as PDF and DXF. Plus inspection plans, measurement sheets, quotations and shop floor planning with tablet reporting on your own network.">
 <link rel="icon" href="../assets/favicon.png">
 <link rel="canonical" href="https://stepdraw.de/en/">
 <link rel="alternate" hreflang="de" href="https://stepdraw.de/">
@@ -64,6 +64,7 @@
   <h2>New in the beta</h2>
   <p class="sub">The most important additions of recent versions – all based on feedback from the shop floor.</p>
   <div class="features news">
+    <div class="feature"><span class="badge">Add-on</span><h3>Shop floor &amp; production planning</h3><p>Machines, schedule and a real delivery date – reporting from a tablet via QR code or NFC, on your own company network without internet. <a href="#werkstatt">Learn more</a></p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Inspection plan from a PDF drawing</h3><p>Drop a customer drawing (PDF) in: dimensions, tolerances, fits and threads are recognised and numbered. Scanned drawings too (offline text recognition). Uncertain spots are marked yellow – add missing ones by drawing a frame.</p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Quotation from a PDF drawing</h3><p>Even without a 3D model: the part envelope is suggested from the drawing, holes, threads and tight tolerances are counted – then on to quotation costing.</p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Measurement sheet for production</h3><p>Columns created automatically from lot size and inspection frequency, references M1, M2 … to the drawing, gauge and gauge number, date and inspector per measurement.</p></div>
@@ -227,7 +228,7 @@
         <li>“Every n-th part”, “n measurements across the lot” or “every part”; first and last part optionally always included</li>
         <li>References M1, M2 … – the numbers on the drawing, not to be confused with sheet zones</li>
         <li>Gauge with number and description, date and inspector under every measurement</li>
-        <li>CSV output as an interface, e.g. for later capture via an app</li>
+        <li>Excel and CSV output; with the Shop floor add-on, record measurements on the tablet and copy them into the inspection plan</li>
       </ul>
     </div>
   </div>
@@ -246,7 +247,7 @@
       <ul class="checks">
         <li>Reads PDFs from common CAD systems, including AutoCAD special characters</li>
         <li>Existing customer balloon numbers are not counted twice</li>
-        <li>Scanned drawings: capture characteristics by framing them (text recognition is planned)</li>
+        <li>Scanned drawings: text recognition offline on your computer, also for sideways or upside-down scans</li>
         <li>Included in the inspection plan add-on</li>
       </ul>
     </div>
@@ -273,9 +274,32 @@
     </div>
   </div>
 
+  <div class="module split" id="werkstatt">
+    <img width="1700" height="900" src="../assets/modul_werkstatt_en.jpg" alt="Shop floor display with machines and a fault, next to it the shop floor app on a phone" loading="lazy">
+    <div>
+      <h3>Shop floor &amp; production planning <span class="badge">new</span></h3>
+      <p class="sub left">From quotation to feedback from the shop floor: machines with hourly rate and capacity, a schedule with a real delivery date, and reporting from a tablet or phone – on your own company network, without internet and without a cloud.</p>
+      <ol class="howto">
+        <li>Set up your machines once: hourly rate, shift time, area (e.g. milling, turning).</li>
+        <li>The quotation costing already shows the delivery date – calculated from the workload, your working days and holidays. When the order comes in, it becomes a shop order with all operations.</li>
+        <li>QR code or NFC sticker on the machine: setup, start, pause, fault and done are reported on the tablet with one tap.</li>
+        <li>Planned-vs-actual and key figures show where time goes. The real times feed into your next costing.</li>
+      </ol>
+      <ul class="checks">
+        <li><b>Your own network:</b> the PC running StepDraw is the server, tablets and phones connect over Wi-Fi in the browser – no app to install, no cost per tablet or machine</li>
+        <li>Job folder per order: drawing, 3D view, part data, photos and notes; job traveller with QR code</li>
+        <li>Enter measurements per part right at the machine – green/red against the limits – and copy them into the inspection report and measurement sheet with one click (with the Inspection plan add-on)</li>
+        <li>Logins with roles (admin, operator, display only) and PIN, restricted to individual areas if needed</li>
+        <li>Shop floor display for a large monitor, key figures with your own targets, Excel evaluation</li>
+        <li>No Wi-Fi at the machine? Reports are kept on the tablet and sent later with the correct time</li>
+        <li>Daily backup; the data can also live in a shared network folder</li>
+      </ul>
+    </div>
+  </div>
+
   <div class="module-paket">
     <h3>Duo bundle</h3>
-    <p>Both modules with <b>one</b> licence key – cheaper than separately.</p>
+    <p>Inspection plan and costing with <b>one</b> licence key – cheaper than separately.<br>Or the <b>complete bundle</b>: all three modules, one key.</p>
     <p class="beta-price">Beta prices – add-on prices will rise with version 1.0. Buy now and keep your price and the full feature set.</p>
   </div>
 
@@ -286,6 +310,10 @@
       <p>After purchase you receive a separate licence key by e-mail. Enter it in the program under <i>Modules → Activate add-on …</i> – done. One key is valid for one computer; to move, deactivate the module there and enter it on the new computer.</p></details>
     <details><summary>Can I use a module on subscription for just a few months?</summary>
       <p>Yes, monthly and yearly subscriptions can be cancelled at the end of the term. The module is then locked again; your drawings and projects are kept.</p></details>
+    <details><summary>Does the shop floor module need internet?</summary>
+      <p>No. Tablets and phones connect over your own Wi-Fi directly to the PC running StepDraw – the data stays in your company. Only updates and licence activation need internet once. Any tablet or phone with a browser will do; the program prints QR labels itself, NFC stickers cost a few cents.</p></details>
+    <details><summary>How many tablets and employees can I connect?</summary>
+      <p>As many as you like – no extra charge per device, machine or login. The licence applies to the PC on which the shop floor module runs.</p></details>
   </div>
 
   <div class="prices after-launch">
@@ -312,6 +340,23 @@
       <ul><li>Both modules with one key</li><li>Cheaper than separately</li></ul>
       <a class="btn disabled" aria-disabled="true" data-buy="paket_kauf">Buy early</a>
       <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="paket_monat">Monthly</a> · <a class="disabled" aria-disabled="true" data-buy-small="paket_jahr">Yearly</a></div>
+    </div>
+    <div class="price" id="werkstatt-preis">
+      <h3>Shop floor &amp; production planning</h3>
+      <div class="amount">€490 <small>net, one-time</small></div>
+      <div class="gross">€583.10 incl. 19&nbsp;% VAT · or €29/month or €290/year net</div>
+      <ul><li>Machines, schedule and delivery date</li><li>Tablet reporting (QR code/NFC) on your own network</li><li>Job folder with 3D view, shop floor display</li><li>Planned vs. actual, key figures, Excel – any number of tablets</li></ul>
+      <a class="btn disabled" aria-disabled="true" data-buy="ws_kauf">Buy early</a>
+      <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="ws_monat">Monthly</a> · <a class="disabled" aria-disabled="true" data-buy-small="ws_jahr">Yearly</a></div>
+    </div>
+    <div class="price best" id="komplett">
+      <span class="tag">All modules</span>
+      <h3>Complete bundle</h3>
+      <div class="amount">€690 <small>net, one-time</small></div>
+      <div class="gross">€821.10 incl. 19&nbsp;% VAT · or €45/month or €450/year net</div>
+      <ul><li>Inspection plan, costing and shop floor with one key</li><li>€938 if bought separately – about a quarter less</li></ul>
+      <a class="btn disabled" aria-disabled="true" data-buy="komplett_kauf">Buy early</a>
+      <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="komplett_monat">Monthly</a> · <a class="disabled" aria-disabled="true" data-buy-small="komplett_jahr">Yearly</a></div>
     </div>
   </div>
 </div></section>
@@ -357,7 +402,7 @@
   <details><summary>Can I use customer drawings in PDF format?</summary>
     <p>Yes, with the inspection plan add-on: <i>Modules → Inspection plan from PDF drawing</i>. StepDraw CAD reads dimensions and notes from PDFs – from a CAD system or scanned (text recognition right on your computer) – numbers them and creates the record and measurement sheet. Uncertain spots are marked and can be corrected. With the quotation costing add-on you can also create a quotation from it. The drawing stays on your computer.</p></details>
   <details><summary>What about scanned paper drawings?</summary>
-    <p>Scanned PDFs contain no readable text. You can still capture the characteristics: frame the spot on the drawing and enter the value. Automatic text recognition for scans is planned.</p></details>
+    <p>They are read: text recognition runs offline on your computer, also for sideways or upside-down scans. With a poor original more spots are marked yellow – then check the value or frame the spot and enter it.</p></details>
   <details><summary>Are StepDraw CAD PDFs searchable?</summary>
     <p>Yes. Dimensions and title block are real text in the PDF – searchable with Ctrl+F and copyable. If you prefer not to, switch it off in the company template (then outlines as before).</p></details>
   <details><summary>How do I get updates?</summary>
@@ -365,6 +410,7 @@
 </div></section>
 
 <footer><div class="wrap">
+  <div class="foot-guides">Guides: <a href="step-to-drawing.html">Convert STEP to a drawing</a><a href="first-article-inspection-report.html">First article inspection report</a><a href="inspection-plan-from-pdf.html">Inspection plan from PDF</a></div>
   <div>© 2026 StepDraw CAD · <a href="mailto:support@stepdraw.de">support@stepdraw.de</a></div>
   <div><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy</a><a href="../agb.html">Terms</a><a href="../widerruf.html">Withdrawal</a></div>
 </div></footer>

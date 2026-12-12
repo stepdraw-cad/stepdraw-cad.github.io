@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create a first article inspection report – with ballooned drawing | StepDraw CAD</title>
+<meta name="description" content="First article inspection report (FAI) with ballooned drawing, upper and lower limits, gauges and OK/not OK – automatically from the drawing, as PDF, Excel or CSV.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="canonical" href="https://stepdraw.de/en/first-article-inspection-report.html">
+<link rel="alternate" hreflang="de" href="https://stepdraw.de/erstmusterpruefbericht.html">
+<link rel="alternate" hreflang="en" href="https://stepdraw.de/en/first-article-inspection-report.html">
+<link rel="alternate" hreflang="x-default" href="https://stepdraw.de/erstmusterpruefbericht.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="StepDraw CAD">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://stepdraw.de/en/first-article-inspection-report.html">
+<meta property="og:title" content="Create a first article inspection report">
+<meta property="og:description" content="First article inspection report (FAI) with ballooned drawing, upper and lower limits, gauges and OK/not OK – automatically from the drawing, as PDF, Excel or CSV.">
+<meta property="og:image" content="https://stepdraw.de/assets/og_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "StepDraw CAD", "item": "https://stepdraw.de/en/"}, {"@type": "ListItem", "position": 2, "name": "Create a first article inspection report", "item": "https://stepdraw.de/en/first-article-inspection-report.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "StepDraw CAD", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "DesignApplication", "url": "https://stepdraw.de/en/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="./"><img class="logo" src="../assets/logo.png" alt="StepDraw CAD"></a><nav><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a class="lang" href="../erstmusterpruefbericht.html" hreflang="de">DE</a></nav></div></header>
+<main class="guide">
+<p class="crumbs"><a href="./">StepDraw CAD</a> › <span>Guide</span></p>
+<h1>Create a first article inspection report</h1>
+<p class="lead">For a first article inspection report, every characteristic on the drawing needs a number, goes into a list with nominal, tolerance and gauge – and is then measured. By hand that takes long and invites mistakes. With the Inspection plan add-on, the list is created from the drawing.</p>
+<figure class="shot"><img width="1600" height="836" src="../assets/modul_pruefplan.jpg" alt="Drawing with numbered inspection characteristics next to the first article inspection report"></figure>
+<h2>What belongs in a first article inspection report</h2>
+<p>Header data (customer, part, drawing number, revision, inspector, date), every characteristic on the drawing with a running number, nominal with tolerance or upper and lower limit, gauge, the measured actual values and the result per characteristic. Plus the drawing with each number placed at its characteristic. Many customers prescribe their own form or a standard (e.g. AS9102, PPAP or VDA volume 2) – clarify this first.</p>
+<h2>How it works in StepDraw CAD</h2>
+<ol class="howto">
+<li><b>Create the drawing</b> – from the STEP file with StepDraw CAD or from an existing PDF drawing (see <a href="inspection-plan-from-pdf.html">inspection plan from PDF</a>).</li>
+<li><b>Modules → Inspection plan &amp; FAI report</b> – all dimensions, holes, threads, tolerances and title block notes are numbered; the numbers appear as balloons on the drawing.</li>
+<li><b>Choose the type</b> – first article inspection report with all characteristics, or production inspection record with only the ticked dimensions.</li>
+<li><b>Assign gauges</b> – from a list in your company template, with gauge number for quality management.</li>
+<li><b>Measure and enter</b> – OK/not OK is shown immediately. With the Shop floor add-on also directly on a tablet at the machine.</li>
+<li><b>Output</b> – PDF (drawing with inspection numbers plus report), Excel or CSV.</li>
+</ol>
+<h2>What happens automatically</h2>
+<ul class="checks">
+<li>Upper and lower limits from ISO 286 (fits) and ISO 2768 (general tolerance)</li>
+<li>Numbers stay stable when you change the drawing later – new characteristics get the next free number</li>
+<li>Live preview of the report while you edit</li>
+<li>Measurement sheet for series production: columns from lot size and inspection frequency, reference M1, M2 … to the drawing</li>
+<li>Balloons never move dimensions – the drawing stays as it is</li>
+</ul>
+<figure class="shot"><img width="1188" height="840" src="../assets/messwerteblatt.jpg" alt="Measurement sheet for production with columns per inspected part" loading="lazy"><figcaption>Measurement sheet for the running series</figcaption></figure>
+<h2>What to keep in mind</h2>
+<p class="note">The StepDraw CAD report is a general, clear inspection record. If your customer requires their own form, transfer the values via Excel or CSV. As always, check that all characteristics are covered before the report goes out.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>What is the difference to the production inspection record?</summary><p>The first article inspection report contains every characteristic on the drawing. In the production inspection record you tick only the dimensions that are actually measured in series production.</p></details>
+<details><summary>Can I use customer drawings?</summary><p>Yes. With “Inspection plan from PDF drawing”, StepDraw CAD reads the dimensions from the customer&#x27;s PDF – scans included – and numbers them.</p></details>
+<details><summary>Do I need a license?</summary><p>The inspection plan is an add-on. You can try it for free; output then carries a watermark.</p></details>
+<div class="cta"><h2>Try it yourself</h2><p>Windows 10/11 (64-bit). The free version is free forever, output carries a watermark.</p><a class="btn btn-primary" href="./#download" data-goatcounter-click="guide-fai-en">Try the beta for free</a> <a class="btn btn-line" href="./#pricing">See pricing</a></div>
+<h2 class="more">More guides</h2>
+<ul class="guides">
+<li><a href="step-to-drawing.html">Convert a STEP file into a technical drawing</a></li>
+<li><a href="inspection-plan-from-pdf.html">Create an inspection plan from a PDF drawing</a></li>
+</ul>
+</main>
+<footer><div class="wrap"><div>© 2026 StepDraw CAD · <a href="mailto:support@stepdraw.de">support@stepdraw.de</a></div><div><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy</a><a href="../agb.html">Terms</a><a href="../widerruf.html">Withdrawal</a></div></div></footer>
+<script src="../ui.js"></script>
+<script data-goatcounter="https://stepdraw.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

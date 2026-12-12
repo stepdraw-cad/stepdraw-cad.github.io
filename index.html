@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StepDraw CAD – Fertigungszeichnungen aus STEP-Dateien</title>
-<meta name="description" content="StepDraw CAD erstellt aus STEP-Dateien automatisch normgerechte Fertigungszeichnungen mit Bemaßung, Schnitten und Einzelheiten – als PDF und DXF. Dazu Prüfplan, Messwerteblatt und Angebot, auch aus vorhandenen PDF-Zeichnungen.">
+<meta name="description" content="StepDraw CAD erstellt aus STEP-Dateien automatisch normgerechte Fertigungszeichnungen mit Bemaßung, Schnitten und Einzelheiten – als PDF und DXF. Dazu Prüfplan, Messwerteblatt, Angebot und Werkstattplanung mit Tablet-Rückmeldung im eigenen Netz.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="canonical" href="https://stepdraw.de/">
 <link rel="alternate" hreflang="de" href="https://stepdraw.de/">
@@ -64,6 +64,7 @@
   <h2>Neu in der Beta</h2>
   <p class="sub">Die wichtigsten Neuerungen der letzten Versionen – alle aus Rückmeldungen aus der Praxis.</p>
   <div class="features news">
+    <div class="feature"><span class="badge">Zusatzmodul</span><h3>Werkstatt &amp; Fertigungsplanung</h3><p>Maschinen, Plan und echter Liefertermin – Rückmeldung per Tablet über QR-Code oder NFC, im eigenen Firmennetz ohne Internet. <a href="#werkstatt">Mehr erfahren</a></p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Prüfplan aus PDF-Zeichnung</h3><p>Kundenzeichnung als PDF hineinziehen: Maße, Toleranzen, Passungen und Gewinde werden erkannt und nummeriert. Auch eingescannte Zeichnungen (Texterkennung offline). Unsichere Stellen sind gelb markiert – nachtragen per Rahmen.</p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Angebot aus PDF-Zeichnung</h3><p>Auch ohne 3D-Modell: Außenmaße werden aus der Zeichnung vorgeschlagen, Bohrungen, Gewinde und enge Toleranzen gezählt – weiter in der Angebotskalkulation.</p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Messwerteblatt für die Fertigung</h3><p>Spalten automatisch aus Losgröße und Prüfhäufigkeit, Bezug M1, M2 … zur Zeichnung, Prüfmittel und Prüfmittel-Nr., Datum und Prüfer je Messung.</p></div>
@@ -226,7 +227,7 @@
         <li>„Jedes n-te Teil“, „n Messungen über das Los“ oder „jedes Teil“, erstes und letztes Teil auf Wunsch immer dabei</li>
         <li>Bezug M1, M2 … – die Nummern auf der Zeichnung, nicht mit Blattzonen verwechselbar</li>
         <li>Prüfmittel mit Nummer und Beschreibung, Datum und Prüfer unter jeder Messung</li>
-        <li>CSV-Ausgabe als Schnittstelle, z. B. für eine spätere Erfassung per App</li>
+        <li>Excel- und CSV-Ausgabe; mit dem Zusatzmodul Werkstatt Messwerte direkt am Tablet erfassen und in den Prüfplan übernehmen</li>
       </ul>
     </div>
   </div>
@@ -245,7 +246,7 @@
       <ul class="checks">
         <li>Liest PDFs aus gängigen CAD-Systemen, auch AutoCAD-Sonderzeichen</li>
         <li>Vorhandene Prüfnummern des Kunden werden nicht doppelt gezählt</li>
-        <li>Eingescannte Zeichnungen: Merkmale per Rahmen erfassen (Texterkennung ist geplant)</li>
+        <li>Eingescannte Zeichnungen: Texterkennung offline auf Ihrem Rechner, auch quer oder verkehrt eingelegte Scans</li>
         <li>Im Zusatzmodul Prüfplan enthalten</li>
       </ul>
     </div>
@@ -272,9 +273,32 @@
     </div>
   </div>
 
+  <div class="module split" id="werkstatt">
+    <img width="1700" height="900" src="assets/modul_werkstatt_de.jpg" alt="Hallenbildschirm mit Maschinen und Störung, daneben die Werkstatt-App auf dem Handy" loading="lazy">
+    <div>
+      <h3>Werkstatt &amp; Fertigungsplanung <span class="badge">neu</span></h3>
+      <p class="sub left">Vom Angebot bis zur Rückmeldung aus der Halle: Maschinen mit Stundensatz und Kapazität, ein Plan mit echtem Liefertermin und Rückmeldung per Tablet oder Handy – im eigenen Firmennetz, ohne Internet und ohne Cloud.</p>
+      <ol class="howto">
+        <li>Maschinen einmal anlegen: Stundensatz, Schichtzeit, Bereich (z. B. Fräserei, Dreherei).</li>
+        <li>Schon in der Angebotskalkulation steht der Liefertermin – berechnet aus der Auslastung, Ihren Arbeitstagen und Feiertagen. Mit dem Auftrag wird daraus ein Werkstattauftrag mit allen Arbeitsgängen.</li>
+        <li>QR-Code oder NFC-Aufkleber an die Maschine: Am Tablet werden Rüsten, Start, Pause, Störung und Fertig mit einem Tipp gemeldet.</li>
+        <li>Soll-Ist-Vergleich und Kennzahlen zeigen, wo Zeit bleibt. Die echten Zeiten fließen in Ihre nächste Kalkulation.</li>
+      </ol>
+      <ul class="checks">
+        <li><b>Eigenes Netz:</b> Der PC mit StepDraw ist der Server, Tablets und Handys verbinden sich per WLAN mit dem Browser – keine App-Installation, keine Kosten je Tablet oder Maschine</li>
+        <li>Arbeitsmappe je Auftrag: Zeichnung, 3D-Ansicht, Teiledaten, Fotos und Notizen; Auftragsbegleitschein mit QR-Code</li>
+        <li>Messwerte je Teil direkt an der Maschine eintragen – grün/rot nach Grenzmaß – und mit einem Klick in Prüfbericht und Messwerteblatt übernehmen (mit Zusatzmodul Prüfplan)</li>
+        <li>Zugänge mit Rollen (Admin, Werker, Nur Anzeige) und PIN, auf einzelne Bereiche beschränkbar</li>
+        <li>Hallenbildschirm für einen großen Monitor, Kennzahlen mit eigenen Richtwerten, Auswertung als Excel</li>
+        <li>Kein WLAN an der Maschine? Meldungen werden auf dem Tablet gemerkt und mit der richtigen Uhrzeit nachgereicht</li>
+        <li>Tägliche Sicherung; die Daten können auch in einem gemeinsamen Netzordner liegen</li>
+      </ul>
+    </div>
+  </div>
+
   <div class="module-paket">
     <h3>Duo-Paket</h3>
-    <p>Beide Module mit <b>einem</b> Lizenzschlüssel – günstiger als einzeln.</p>
+    <p>Prüfplan und Kalkulation mit <b>einem</b> Lizenzschlüssel – günstiger als einzeln.<br>Oder das <b>Komplettpaket</b>: alle drei Module, ein Schlüssel.</p>
     <p class="beta-price">Beta-Preise – die Preise der Zusatzmodule steigen mit Version 1.0. Wer jetzt kauft, behält seinen Preis und den vollen Funktionsumfang.</p>
   </div>
 
@@ -285,6 +309,10 @@
       <p>Nach dem Kauf erhalten Sie per E-Mail einen eigenen Lizenzschlüssel. Im Programm unter <i>Module → Zusatzmodul freischalten …</i> eingeben – fertig. Ein Schlüssel gilt für einen Rechner; beim Rechnerwechsel das Modul dort abmelden und auf dem neuen Rechner eingeben.</p></details>
     <details><summary>Kann ich ein Modul im Abo nur für einige Monate nutzen?</summary>
       <p>Ja, Monats- und Jahresabos sind zum Ende der Laufzeit kündbar. Danach ist das Modul wieder gesperrt; Ihre Zeichnungen und Projekte bleiben erhalten.</p></details>
+    <details><summary>Braucht die Werkstatt Internet?</summary>
+      <p>Nein. Tablets und Handys verbinden sich über Ihr eigenes WLAN direkt mit dem PC, auf dem StepDraw läuft – die Daten bleiben in Ihrem Betrieb. Nur Updates und die Freischaltung der Lizenz brauchen einmal Internet. Ein beliebiges Tablet oder Handy mit Browser genügt; QR-Etiketten druckt das Programm selbst, NFC-Aufkleber kosten wenige Cent.</p></details>
+    <details><summary>Wie viele Tablets und Mitarbeiter kann ich anbinden?</summary>
+      <p>So viele Sie möchten – ohne Aufpreis je Gerät, Maschine oder Zugang. Die Lizenz gilt für den PC, auf dem die Werkstatt läuft.</p></details>
   </div>
 
   <div class="prices after-launch">
@@ -311,6 +339,23 @@
       <ul><li>Beide Module mit einem Schlüssel</li><li>Günstiger als einzeln</li></ul>
       <a class="btn disabled" aria-disabled="true" data-buy="paket_kauf">Vorab kaufen</a>
       <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="paket_monat">Monatsabo</a> · <a class="disabled" aria-disabled="true" data-buy-small="paket_jahr">Jahresabo</a></div>
+    </div>
+    <div class="price" id="werkstatt-preis">
+      <h3>Werkstatt &amp; Fertigungsplanung</h3>
+      <div class="amount">490 € <small>netto einmalig</small></div>
+      <div class="gross">583,10 € inkl. 19&nbsp;% MwSt. · oder 29 €/Monat bzw. 290 €/Jahr netto</div>
+      <ul><li>Maschinen, Plan und Liefertermin</li><li>Rückmeldung per Tablet (QR-Code/NFC) im eigenen Netz</li><li>Arbeitsmappe mit 3D-Ansicht, Hallenbildschirm</li><li>Soll-Ist, Kennzahlen, Excel – beliebig viele Tablets</li></ul>
+      <a class="btn disabled" aria-disabled="true" data-buy="ws_kauf">Vorab kaufen</a>
+      <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="ws_monat">Monatsabo</a> · <a class="disabled" aria-disabled="true" data-buy-small="ws_jahr">Jahresabo</a></div>
+    </div>
+    <div class="price best" id="komplett">
+      <span class="tag">Alle Module</span>
+      <h3>Komplettpaket</h3>
+      <div class="amount">690 € <small>netto einmalig</small></div>
+      <div class="gross">821,10 € inkl. 19&nbsp;% MwSt. · oder 45 €/Monat bzw. 450 €/Jahr netto</div>
+      <ul><li>Prüfplan, Kalkulation und Werkstatt mit einem Schlüssel</li><li>Einzeln zusammen 938 € – rund ein Viertel günstiger</li></ul>
+      <a class="btn disabled" aria-disabled="true" data-buy="komplett_kauf">Vorab kaufen</a>
+      <div class="sublinks"><a class="disabled" aria-disabled="true" data-buy-small="komplett_monat">Monatsabo</a> · <a class="disabled" aria-disabled="true" data-buy-small="komplett_jahr">Jahresabo</a></div>
     </div>
   </div>
 </div></section>
@@ -358,7 +403,7 @@
   <details><summary>Kann ich auch Kundenzeichnungen als PDF verwenden?</summary>
     <p>Ja, mit dem Zusatzmodul Prüfplan: <i>Module → Prüfplan aus PDF-Zeichnung</i>. StepDraw CAD liest Maße und Angaben aus PDFs – aus dem CAD-System oder eingescannt (Texterkennung direkt auf Ihrem Rechner) –, nummeriert sie und erstellt Protokoll und Messwerteblatt. Unsichere Stellen werden markiert und lassen sich korrigieren. Mit dem Zusatzmodul Angebotskalkulation entsteht daraus auch ein Angebot. Die Zeichnung bleibt dabei auf Ihrem Rechner.</p></details>
   <details><summary>Was ist mit eingescannten Papierzeichnungen?</summary>
-    <p>Eingescannte PDFs enthalten keinen lesbaren Text. Sie können die Merkmale trotzdem erfassen: Stelle auf der Zeichnung einrahmen und den Wert eintragen. Eine automatische Texterkennung für Scans ist geplant.</p></details>
+    <p>Werden gelesen: Die Texterkennung läuft offline direkt auf Ihrem Rechner, auch bei quer oder verkehrt eingelegten Scans. Bei schlechter Vorlage sind mehr Stellen gelb markiert – dann den Wert prüfen oder die Stelle einrahmen und eintragen.</p></details>
   <details><summary>Sind die PDFs von StepDraw CAD durchsuchbar?</summary>
     <p>Ja. Maße und Schriftfeld stehen als echter Text in der PDF – suchbar mit Strg+F und kopierbar. Wer das nicht möchte, schaltet es in der Firmenvorlage ab (dann wie früher als Umrisse).</p></details>
   <details><summary>Welche Normen werden unterstützt?</summary>
@@ -368,6 +413,7 @@
 </div></section>
 
 <footer><div class="wrap">
+  <div class="foot-guides">Anleitungen: <a href="step-in-zeichnung.html">STEP in Zeichnung umwandeln</a><a href="erstmusterpruefbericht.html">Erstmusterprüfbericht erstellen</a><a href="pruefplan-aus-pdf.html">Prüfplan aus PDF</a></div>
   <div>© 2026 StepDraw CAD · <a href="mailto:support@stepdraw.de">support@stepdraw.de</a></div>
   <div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="widerruf.html">Widerruf &amp; Kündigung</a></div>
 </div></footer>

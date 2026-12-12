@@ -2,17 +2,59 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://stepdraw.de/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/"/>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://stepdraw.de/en/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/"/>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stepdraw.de/step-in-zeichnung.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/step-in-zeichnung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/step-to-drawing.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stepdraw.de/en/step-to-drawing.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/step-in-zeichnung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/step-to-drawing.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stepdraw.de/erstmusterpruefbericht.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/erstmusterpruefbericht.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/first-article-inspection-report.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stepdraw.de/en/first-article-inspection-report.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/erstmusterpruefbericht.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/first-article-inspection-report.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stepdraw.de/pruefplan-aus-pdf.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/pruefplan-aus-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/inspection-plan-from-pdf.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stepdraw.de/en/inspection-plan-from-pdf.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stepdraw.de/pruefplan-aus-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stepdraw.de/en/inspection-plan-from-pdf.html"/>
+    <priority>0.8</priority>
   </url>
   <url><loc>https://stepdraw.de/impressum.html</loc><priority>0.2</priority></url>
   <url><loc>https://stepdraw.de/datenschutz.html</loc><priority>0.2</priority></url>

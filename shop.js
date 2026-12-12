@@ -23,6 +23,14 @@ const SHOP = {
     paket_kauf:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/aa21e828-4994-4190-9c19-81cf0967fdaa",   // Duo-Paket Prüfplan + Kalkulation
     paket_monat: "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/aa21e828-4994-4190-9c19-81cf0967fdaa",
     paket_jahr:  "https://stepdraw-cad.lemonsqueezy.com/checkout/buy/aa21e828-4994-4190-9c19-81cf0967fdaa",
+    // Werkstatt & Fertigungsplanung und Komplettpaket (alle drei Module): Links eintragen, sobald die Produkte
+    // in Lemon Squeezy angelegt sind. Leer = Knopf zeigt „In Kürze erhältlich“.
+    ws_kauf:  "",
+    ws_monat: "",
+    ws_jahr:  "",
+    komplett_kauf:  "",
+    komplett_monat: "",
+    komplett_jahr:  "",
   },
   download: "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/latest/download/StepDraw-Setup.exe",
   store: "",                         // Link zum Microsoft-Store-Eintrag
@@ -56,7 +64,7 @@ const SHOP = {
         a.classList.add("disabled");
         a.classList.remove("btn-primary");
         a.setAttribute("aria-disabled", "true");
-        if (!checkout) { a.textContent = en ? "Available soon" : "In Kürze erhältlich"; a.title = ""; }
+        if (!checkout || !url) { a.textContent = en ? "Available soon" : "In Kürze erhältlich"; a.title = ""; }
         else a.title = en ? "Please confirm the beta notes above first" : "Bitte zuerst die Beta-Hinweise oben bestätigen";
       }
     });

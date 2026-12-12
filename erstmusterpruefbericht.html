@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erstmusterprüfbericht erstellen – mit nummerierter Zeichnung | StepDraw CAD</title>
+<meta name="description" content="Erstmusterprüfbericht (EMPB) mit nummerierter Zeichnung, Höchst- und Mindestmaßen, Prüfmitteln und i. O./n. i. O. – automatisch aus der Zeichnung, als PDF, Excel oder CSV.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="canonical" href="https://stepdraw.de/erstmusterpruefbericht.html">
+<link rel="alternate" hreflang="de" href="https://stepdraw.de/erstmusterpruefbericht.html">
+<link rel="alternate" hreflang="en" href="https://stepdraw.de/en/first-article-inspection-report.html">
+<link rel="alternate" hreflang="x-default" href="https://stepdraw.de/erstmusterpruefbericht.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="StepDraw CAD">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://stepdraw.de/erstmusterpruefbericht.html">
+<meta property="og:title" content="Erstmusterprüfbericht erstellen">
+<meta property="og:description" content="Erstmusterprüfbericht (EMPB) mit nummerierter Zeichnung, Höchst- und Mindestmaßen, Prüfmitteln und i. O./n. i. O. – automatisch aus der Zeichnung, als PDF, Excel oder CSV.">
+<meta property="og:image" content="https://stepdraw.de/assets/og_de.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "StepDraw CAD", "item": "https://stepdraw.de/"}, {"@type": "ListItem", "position": 2, "name": "Erstmusterprüfbericht erstellen", "item": "https://stepdraw.de/erstmusterpruefbericht.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "StepDraw CAD", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "DesignApplication", "url": "https://stepdraw.de/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="index.html"><img class="logo" src="assets/logo.png" alt="StepDraw CAD"></a><nav><a href="index.html#funktionen">Funktionen</a><a href="index.html#preise">Preise</a><a class="lang" href="en/first-article-inspection-report.html" hreflang="en">EN</a></nav></div></header>
+<main class="guide">
+<p class="crumbs"><a href="index.html">StepDraw CAD</a> › <span>Anleitung</span></p>
+<h1>Erstmusterprüfbericht erstellen</h1>
+<p class="lead">Für einen Erstmusterprüfbericht muss jedes Merkmal der Zeichnung eine Nummer bekommen, mit Sollmaß, Toleranz und Prüfmittel in eine Liste – und danach gemessen werden. Von Hand dauert das lange und ist fehleranfällig. Mit dem Zusatzmodul Prüfplan entsteht die Liste aus der Zeichnung.</p>
+<figure class="shot"><img width="1600" height="836" src="assets/modul_pruefplan.jpg" alt="Zeichnung mit nummerierten Prüfmerkmalen neben dem Erstmusterprüfbericht"></figure>
+<h2>Was in einen Erstmusterprüfbericht gehört</h2>
+<p>Kopfdaten (Kunde, Teil, Zeichnungsnummer, Index, Prüfer, Datum), alle Merkmale der Zeichnung mit fortlaufender Nummer, Sollmaß mit Toleranz bzw. Höchst- und Mindestmaß, Prüfmittel, die gemessenen Ist-Werte und das Ergebnis je Merkmal. Dazu die Zeichnung, auf der jede Nummer am Merkmal steht. Viele Kunden geben ein eigenes Formular oder einen Standard vor (z. B. VDA Band 2 oder PPAP in der Automobilindustrie) – klären Sie das vorher.</p>
+<h2>So geht's mit StepDraw CAD</h2>
+<ol class="howto">
+<li><b>Zeichnung erstellen</b> – aus der STEP-Datei mit StepDraw CAD oder aus einer vorhandenen PDF-Zeichnung (siehe <a href="pruefplan-aus-pdf.html">Prüfplan aus PDF</a>).</li>
+<li><b>Module → Prüfplan &amp; Erstmusterprüfbericht</b> – alle Maße, Bohrungen, Gewinde, Toleranzen und Angaben aus dem Schriftfeld werden nummeriert; die Nummern stehen als Ballon an der Zeichnung.</li>
+<li><b>Art wählen</b> – Erstmusterprüfbericht mit allen Merkmalen oder Fertigungsprüfprotokoll nur mit den angehakten Maßen.</li>
+<li><b>Prüfmittel zuordnen</b> – per Auswahlliste aus Ihrer Firmenvorlage, mit Prüfmittel-Nummer für das QM.</li>
+<li><b>Messen und eintragen</b> – i. O./n. i. O. wird sofort angezeigt. Mit dem Zusatzmodul Werkstatt auch direkt am Tablet an der Maschine.</li>
+<li><b>Ausgeben</b> – PDF (Zeichnung mit Prüfnummern plus Protokoll), Excel oder CSV.</li>
+</ol>
+<h2>Was automatisch passiert</h2>
+<ul class="checks">
+<li>Höchst- und Mindestmaße aus ISO 286 (Passungen) und ISO 2768 (Allgemeintoleranz)</li>
+<li>Nummern bleiben stabil, wenn Sie die Zeichnung später ändern – neue Merkmale bekommen die nächste freie Nummer</li>
+<li>Live-Vorschau des Protokolls während der Bearbeitung</li>
+<li>Messwerteblatt für die Serie: Spalten aus Losgröße und Prüfhäufigkeit, Bezug M1, M2 … zur Zeichnung</li>
+<li>Prüfballons verschieben keine Maße – die Zeichnung bleibt, wie sie ist</li>
+</ul>
+<figure class="shot"><img width="1188" height="840" src="assets/messwerteblatt.jpg" alt="Messwerteblatt für die Fertigung mit Spalten je geprüftem Teil" loading="lazy"><figcaption>Messwerteblatt für die laufende Serie</figcaption></figure>
+<h2>Worauf Sie achten sollten</h2>
+<p class="note">Der Prüfbericht von StepDraw CAD ist ein allgemeines, übersichtliches Protokoll. Verlangt Ihr Kunde ein eigenes Formular, übernehmen Sie die Werte per Excel oder CSV. Prüfen Sie wie immer, ob alle Merkmale erfasst sind, bevor der Bericht rausgeht.</p>
+<h2>Häufige Fragen</h2>
+<details><summary>Was ist der Unterschied zum Fertigungsprüfprotokoll?</summary><p>Der Erstmusterprüfbericht enthält alle Merkmale der Zeichnung. Im Fertigungsprüfprotokoll haken Sie nur die Maße an, die in der Serie wirklich gemessen werden.</p></details>
+<details><summary>Kann ich auch Kundenzeichnungen verwenden?</summary><p>Ja. Mit „Prüfplan aus PDF-Zeichnung“ liest StepDraw CAD die Maße aus der PDF des Kunden – auch aus Scans – und nummeriert sie.</p></details>
+<details><summary>Brauche ich dafür eine Lizenz?</summary><p>Der Prüfplan ist ein Zusatzmodul. Testen können Sie ihn kostenlos; Ausgaben tragen dann ein Wasserzeichen.</p></details>
+<div class="cta"><h2>Selbst ausprobieren</h2><p>Windows 10/11 (64 Bit). Die Free-Version ist dauerhaft kostenlos, Ausgaben tragen ein Wasserzeichen.</p><a class="btn btn-primary" href="index.html#download" data-goatcounter-click="guide-fai-de">Beta kostenlos testen</a> <a class="btn btn-line" href="index.html#preise">Preise ansehen</a></div>
+<h2 class="more">Weitere Anleitungen</h2>
+<ul class="guides">
+<li><a href="step-in-zeichnung.html">STEP-Datei in eine technische Zeichnung umwandeln</a></li>
+<li><a href="pruefplan-aus-pdf.html">Prüfplan aus einer PDF-Zeichnung erstellen</a></li>
+</ul>
+</main>
+<footer><div class="wrap"><div>© 2026 StepDraw CAD · <a href="mailto:support@stepdraw.de">support@stepdraw.de</a></div><div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="widerruf.html">Widerruf &amp; Kündigung</a></div></div></footer>
+<script src="ui.js"></script>
+<script data-goatcounter="https://stepdraw.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
