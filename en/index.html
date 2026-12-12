@@ -65,6 +65,10 @@
   <p class="sub">The most important additions of recent versions – all based on feedback from the shop floor.</p>
   <div class="features news">
     <div class="feature"><span class="badge">Add-on</span><h3>Shop floor &amp; production planning</h3><p>Machines, schedule and a real delivery date – reporting from a tablet via QR code or NFC, on your own company network without internet. <a href="#werkstatt">Learn more</a></p></div>
+    <div class="feature"><span class="badge">from 0.1.36</span><h3>Assembly STEP files</h3><p>Pick a single part from an assembly, draw the whole assembly or every part separately via batch processing – identical parts only once, with quantity. The project remembers the part.</p></div>
+    <div class="feature"><span class="badge">from 0.1.36</span><h3>Company template per customer</h3><p>Several company templates with their own title block, logo and numbering – switch in the menu. A project opens with the template it was drawn with.</p></div>
+    <div class="feature"><span class="badge">from 0.1.36</span><h3>Fit table &amp; PDF/A</h3><p>All fits collected above the title block, with deviations and limits per ISO 286. PDF optionally as PDF/A-1b for archiving.</p></div>
+    <div class="feature"><span class="badge">from 0.1.36</span><h3>Cp/Cpk in the measurement sheet</h3><p>Process capability per characteristic on its own page, in Excel and CSV – capable from Cpk 1.33, marked as preliminary below 25 values.</p></div>
     <div class="feature"><span class="badge">from 0.1.36</span><h3>Team, holidays &amp; NFC check-in</h3><p>Who does what, who is in: holidays and absences feed into planning, and each person’s workload is visible at a glance. Check in at the workplace with a phone or NFC tag – with privacy built in. <a href="#werkstatt">Learn more</a></p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Inspection plan from a PDF drawing</h3><p>Drop a customer drawing (PDF) in: dimensions, tolerances, fits and threads are recognised and numbered. Scanned drawings too (offline text recognition). Uncertain spots are marked yellow – add missing ones by drawing a frame.</p></div>
     <div class="feature"><span class="badge">Add-on</span><h3>Quotation from a PDF drawing</h3><p>Even without a 3D model: the part envelope is suggested from the drawing, holes, threads and tight tolerances are counted – then on to quotation costing.</p></div>
@@ -137,7 +141,8 @@
     <div class="feature"><h3>Sections instead of hidden lines</h3><p>Full, half and partial sections are chosen automatically (ISO 128-3).</p></div>
     <div class="feature"><h3>Detail views</h3><p>Crowded areas are shown enlarged and dimensioned there – on a second sheet if needed.</p></div>
     <div class="feature"><h3>Holes &amp; threads</h3><p>“4× M6”, “Ø10 / counterbore Ø16×6” per ISO 15786 and ISO 6410.</p></div>
-    <div class="feature"><h3>Your title block</h3><p>Company, logo, people, material with density, mass and centre of gravity, general tolerance ISO 2768.</p></div>
+    <div class="feature"><h3>Your title block</h3><p>Company, logo, people, material with density, mass and centre of gravity, general tolerance ISO 2768 – optionally one template per customer.</p></div>
+    <div class="feature"><h3>Assemblies</h3><p>Pick a single part from an assembly STEP file or draw every part separately (from 0.1.36).</p></div>
     <div class="feature"><h3>PDF, DXF, print</h3><p>True to scale on A4 to A0, line widths per ISO 128-2, multiple sheets, print preview, 3D view of the part.</p></div>
     <div class="feature"><h3>Offline &amp; confidential</h3><p>Your models and drawings never leave your computer.</p></div>
     <div class="feature"><h3>Tolerances &amp; fits</h3><p>ISO 286 fits, geometric tolerances, surface texture symbols.</p></div>
@@ -145,6 +150,24 @@
     <div class="feature"><h3>Searchable PDFs</h3><p>Text in the PDF stays text – search, copy, process. Switchable in the company template.</p></div>
     <div class="feature"><h3>Continuously improved</h3><p>Regular updates – the program notifies you of new versions. Your work is saved automatically.</p></div>
   </div>
+</div></section>
+
+<section id="calculator"><div class="wrap">
+  <h2>What does it save you?</h2>
+  <p class="sub">Use your own numbers. The fields are filled with example values – how much time you actually save depends on your parts. The best way to find out is the free version.</p>
+  <form class="calc" id="calc" onsubmit="return false" data-lang="en">
+    <label>Drawings per month<input type="number" id="c-n" min="0" max="10000" step="1" value="20" inputmode="numeric"></label>
+    <label>Minutes per drawing today<input type="number" id="c-before" min="0" max="1000" step="1" value="45" inputmode="numeric"></label>
+    <label>Minutes per drawing with StepDraw <small>(your estimate)</small><input type="number" id="c-after" min="0" max="1000" step="1" value="15" inputmode="numeric"></label>
+    <label>Hourly rate in € <small>(net)</small><input type="number" id="c-rate" min="0" max="1000" step="1" value="60" inputmode="numeric"></label>
+    <output class="calc-out" for="c-n c-before c-after c-rate" aria-live="polite">
+      <span><b id="c-hours">–</b> hours per month</span>
+      <span><b id="c-month">–</b> per month</span>
+      <span><b id="c-year">–</b> per year</span>
+      <small id="c-pay"></small>
+    </output>
+  </form>
+  <p class="calc-note">Calculation: drawings × (minutes today − minutes with StepDraw) × hourly rate. Compared with the annual subscription (€290 net). Nothing is stored or sent.</p>
 </div></section>
 
 <section id="pricing" class="soft"><div class="wrap">
@@ -229,6 +252,7 @@
         <li>“Every n-th part”, “n measurements across the lot” or “every part”; first and last part optionally always included</li>
         <li>References M1, M2 … – the numbers on the drawing, not to be confused with sheet zones</li>
         <li>Gauge with number and description, date and inspector under every measurement</li>
+        <li>Process capability Cp/Cpk per characteristic on its own page, in Excel and CSV (from 0.1.36)</li>
         <li>Excel and CSV output; with the Shop floor add-on, record measurements on the tablet and copy them into the inspection plan</li>
       </ul>
     </div>
@@ -302,6 +326,8 @@
         <li><b>Team board</b> for a workshop monitor – like a notice board: who is working on what, notices with an expiry date; initials only if you prefer (from 0.1.36)</li>
         <li>Request holiday, training or a day off on the tablet – approve or decline with one click on the PC (from 0.1.36)</li>
         <li>No Wi-Fi at the machine? Reports are kept on the tablet and sent later with the correct time</li>
+        <li>Working hours per weekday (e.g. shorter Fridays) and a <b>weekly plan as PDF</b> for the notice board – anyone absent is only shown as “not here” (from 0.1.36)</li>
+        <li>Calipers with USB or Bluetooth output (keyboard mode) enter values directly on the tablet; after the last value the next part opens (from 0.1.36)</li>
         <li>Daily backup; the data can also live in a shared network folder</li>
       </ul>
     </div>
@@ -436,6 +462,7 @@ fetch("../counter.json", {cache: "no-store"}).then(r => r.json()).then(d => {
 </script>
 <script src="../shop.js"></script>
 <script src="../ui.js"></script>
+<script src="../rechner.js"></script>
 <script data-goatcounter="https://stepdraw.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -66,6 +66,10 @@
   <div class="features news">
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Werkstatt &amp; Fertigungsplanung</h3><p>Maschinen, Plan und echter Liefertermin – Rückmeldung per Tablet über QR-Code oder NFC, im eigenen Firmennetz ohne Internet. <a href="#werkstatt">Mehr erfahren</a></p></div>
     <div class="feature"><span class="badge">ab 0.1.36</span><h3>Team, Urlaub &amp; Einbuchen per NFC</h3><p>Wer macht was, wer ist da: Urlaub und Fehltage fließen in die Planung, die Auslastung je Person ist auf einen Blick sichtbar. Einbuchen am Platz per Handy oder NFC-Anhänger – mit eingebautem Datenschutz. <a href="#werkstatt">Mehr erfahren</a></p></div>
+    <div class="feature"><span class="badge">ab 0.1.36</span><h3>Baugruppen-STEP</h3><p>Aus einer Baugruppe ein Einzelteil wählen, die ganze Baugruppe zeichnen oder alle Teile einzeln per Stapelverarbeitung – gleiche Teile nur einmal, mit Anzahl. Das Projekt merkt sich das Teil.</p></div>
+    <div class="feature"><span class="badge">ab 0.1.36</span><h3>Firmenvorlage je Auftraggeber</h3><p>Mehrere Firmenvorlagen mit eigenem Schriftfeld, Logo und Nummernkreis – umschalten im Menü. Ein Projekt öffnet mit der Vorlage, mit der es gezeichnet wurde.</p></div>
+    <div class="feature"><span class="badge">ab 0.1.36</span><h3>Passmaßtabelle &amp; PDF/A</h3><p>Alle Passungen gesammelt über dem Schriftfeld, mit Abmaßen und Grenzmaßen nach ISO 286. PDF auf Wunsch als PDF/A-1b für die Archivierung.</p></div>
+    <div class="feature"><span class="badge">ab 0.1.36</span><h3>Cp/Cpk im Messwerteblatt</h3><p>Prozessfähigkeit je Merkmal als eigene Seite, in Excel und CSV – fähig ab Cpk 1,33, unter 25 Werten als vorläufig markiert.</p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Prüfplan aus PDF-Zeichnung</h3><p>Kundenzeichnung als PDF hineinziehen: Maße, Toleranzen, Passungen und Gewinde werden erkannt und nummeriert. Auch eingescannte Zeichnungen (Texterkennung offline). Unsichere Stellen sind gelb markiert – nachtragen per Rahmen.</p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Angebot aus PDF-Zeichnung</h3><p>Auch ohne 3D-Modell: Außenmaße werden aus der Zeichnung vorgeschlagen, Bohrungen, Gewinde und enge Toleranzen gezählt – weiter in der Angebotskalkulation.</p></div>
     <div class="feature"><span class="badge">Zusatzmodul</span><h3>Messwerteblatt für die Fertigung</h3><p>Spalten automatisch aus Losgröße und Prüfhäufigkeit, Bezug M1, M2 … zur Zeichnung, Prüfmittel und Prüfmittel-Nr., Datum und Prüfer je Messung.</p></div>
@@ -136,7 +140,8 @@
     <div class="feature"><h3>Schnitte statt verdeckter Kanten</h3><p>Vollschnitt, Halbschnitt und Teilschnitt werden automatisch gewählt (ISO 128-3).</p></div>
     <div class="feature"><h3>Einzelheiten</h3><p>Enge Bereiche werden vergrößert dargestellt und dort bemaßt – auf Wunsch auf einem zweiten Blatt.</p></div>
     <div class="feature"><h3>Bohrungen &amp; Gewinde</h3><p>„4× M6“, „Ø10 / Senkung Ø16×6“ nach ISO 15786 und ISO 6410, Kernlöcher nach DIN 336.</p></div>
-    <div class="feature"><h3>Ihr Schriftfeld</h3><p>Firma, Logo, Personen, Werkstoff mit Dichte, Masse und Schwerpunkt, Allgemeintoleranz ISO 2768.</p></div>
+    <div class="feature"><h3>Ihr Schriftfeld</h3><p>Firma, Logo, Personen, Werkstoff mit Dichte, Masse und Schwerpunkt, Allgemeintoleranz ISO 2768 – auf Wunsch eine Vorlage je Auftraggeber.</p></div>
+    <div class="feature"><h3>Baugruppen</h3><p>Einzelteil aus einer Baugruppen-STEP wählen oder alle Teile einzeln zeichnen lassen (ab 0.1.36).</p></div>
     <div class="feature"><h3>PDF, DXF, Druck</h3><p>Maßstabsgetreu auf A4 bis A0, Linienbreiten nach ISO 128-2, mehrere Blätter, Druckvorschau, 3D-Ansicht des Bauteils.</p></div>
     <div class="feature"><h3>Offline &amp; vertraulich</h3><p>Ihre Modelle und Zeichnungen verlassen Ihren Rechner nicht.</p></div>
     <div class="feature"><h3>Toleranzen &amp; Passungen</h3><p>ISO 286 Passungen, Form- und Lagetoleranzen, Oberflächenangaben.</p></div>
@@ -144,6 +149,24 @@
     <div class="feature"><h3>Durchsuchbare PDFs</h3><p>Text in der PDF bleibt Text – suchen, kopieren, weiterverarbeiten. Umschaltbar in der Firmenvorlage.</p></div>
     <div class="feature"><h3>Ständig verbessert</h3><p>Regelmäßige Updates – das Programm meldet neue Versionen automatisch. Ihr Stand wird automatisch gesichert.</p></div>
   </div>
+</div></section>
+
+<section id="rechner"><div class="wrap">
+  <h2>Was spart das bei Ihnen?</h2>
+  <p class="sub">Rechnen Sie mit Ihren eigenen Zahlen. Die Felder sind mit Beispielwerten vorbelegt – wie viel Zeit Sie tatsächlich sparen, hängt von Ihren Teilen ab. Am besten probieren Sie es mit der kostenlosen Free-Version aus.</p>
+  <form class="calc" id="calc" onsubmit="return false" data-lang="de">
+    <label>Zeichnungen pro Monat<input type="number" id="c-n" min="0" max="10000" step="1" value="20" inputmode="numeric"></label>
+    <label>Minuten je Zeichnung bisher<input type="number" id="c-before" min="0" max="1000" step="1" value="45" inputmode="numeric"></label>
+    <label>Minuten je Zeichnung mit StepDraw <small>(Ihre Schätzung)</small><input type="number" id="c-after" min="0" max="1000" step="1" value="15" inputmode="numeric"></label>
+    <label>Stundensatz in € <small>(netto)</small><input type="number" id="c-rate" min="0" max="1000" step="1" value="60" inputmode="numeric"></label>
+    <output class="calc-out" for="c-n c-before c-after c-rate" aria-live="polite">
+      <span><b id="c-hours">–</b> Stunden pro Monat</span>
+      <span><b id="c-month">–</b> pro Monat</span>
+      <span><b id="c-year">–</b> pro Jahr</span>
+      <small id="c-pay"></small>
+    </output>
+  </form>
+  <p class="calc-note">Rechnung: Zeichnungen × (Minuten bisher − Minuten mit StepDraw) × Stundensatz. Verglichen wird mit dem Jahresabo (290 € netto). Nichts davon wird gespeichert oder gesendet.</p>
 </div></section>
 
 <section id="preise" class="soft"><div class="wrap">
@@ -228,6 +251,7 @@
         <li>„Jedes n-te Teil“, „n Messungen über das Los“ oder „jedes Teil“, erstes und letztes Teil auf Wunsch immer dabei</li>
         <li>Bezug M1, M2 … – die Nummern auf der Zeichnung, nicht mit Blattzonen verwechselbar</li>
         <li>Prüfmittel mit Nummer und Beschreibung, Datum und Prüfer unter jeder Messung</li>
+        <li>Prozessfähigkeit Cp/Cpk je Merkmal als eigene Seite, in Excel und CSV (ab 0.1.36)</li>
         <li>Excel- und CSV-Ausgabe; mit dem Zusatzmodul Werkstatt Messwerte direkt am Tablet erfassen und in den Prüfplan übernehmen</li>
       </ul>
     </div>
@@ -301,6 +325,8 @@
         <li><b>Teamtafel</b> für den Monitor in der Werkstatt – wie ein Aushang: wer gerade woran arbeitet, Mitteilungen mit Ablaufdatum; wahlweise nur Kürzel (ab 0.1.36)</li>
         <li>Urlaub, Schulung oder freien Tag am Tablet beantragen – genehmigen oder ablehnen mit einem Klick am PC (ab 0.1.36)</li>
         <li>Kein WLAN an der Maschine? Meldungen werden auf dem Tablet gemerkt und mit der richtigen Uhrzeit nachgereicht</li>
+        <li>Arbeitszeit je Wochentag (z. B. Fr. kürzer) und <b>Wochenplan als PDF</b> zum Aushängen – wer nicht da ist, steht nur als „nicht da“ (ab 0.1.36)</li>
+        <li>Messschieber mit USB- oder Bluetooth-Ausgang (Tastaturmodus) tragen direkt am Tablet ein; nach dem letzten Wert geht es zum nächsten Teil (ab 0.1.36)</li>
         <li>Tägliche Sicherung; die Daten können auch in einem gemeinsamen Netzordner liegen</li>
       </ul>
     </div>
@@ -440,6 +466,7 @@ fetch("counter.json", {cache: "no-store"}).then(r => r.json()).then(d => {
 </script>
 <script src="shop.js"></script>
 <script src="ui.js"></script>
+<script src="rechner.js"></script>
 <script data-goatcounter="https://stepdraw.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -367,3 +367,20 @@ html.live #zusatzmodule .prices.after-launch { grid-template-columns: repeat(6, 
 .keys .key b { display: block; color: var(--navy); font-weight: 650; margin-bottom: .2rem; }
 .keys .key span { color: var(--muted); font-size: .9375rem; line-height: 1.45; }
 .keys-head { margin: 1.4rem 0 0; font-weight: 650; color: var(--navy); }
+
+/* Ersparnis-Rechner */
+.calc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.5rem;
+  background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.4rem; }
+.calc label { display: flex; flex-direction: column; gap: .4rem; font-weight: 600; font-size: .9375rem; }
+.calc label small { font-weight: 400; color: var(--muted); }
+.calc input { font: inherit; font-weight: 400; padding: .6rem .75rem; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--bg); color: var(--text); min-width: 0; margin-top: auto; }
+.calc input:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.calc-out { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .5rem 2rem; align-items: baseline;
+  border-top: 1px solid var(--border); padding-top: 1rem; }
+.calc-out span { color: var(--muted); }
+.calc-out b { font-size: 1.6rem; color: var(--navy); font-variant-numeric: tabular-nums; margin-right: .25rem; }
+.calc-out small { flex-basis: 100%; font-size: .9375rem; color: var(--text); }
+.calc-note { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .calc { grid-template-columns: 1fr; } }
