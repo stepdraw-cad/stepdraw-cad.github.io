@@ -313,6 +313,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
 .beta-box h3 { margin: 0 0 .6rem; }
 .beta-box ul { margin: 0 0 .8rem; padding-left: 1.2rem; }
 .beta-box li { margin: .35rem 0; }
+.beta-box.school { margin: 2rem auto 0; text-align: left; }
 .beta-box .small { color: var(--muted); font-size: .875rem; margin: 0 0 .9rem; }
 .beta-ok { display: flex; gap: .6rem; align-items: flex-start; background: #fff6e0; border-radius: 10px;
            padding: .7rem .85rem; font-size: .9375rem; cursor: pointer; }
