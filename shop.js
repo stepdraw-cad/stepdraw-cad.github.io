@@ -2,8 +2,8 @@
 // Kauflinks aus Polar (polar.sh → Products → Checkout Links). Je Produktfamilie ein Link; dort wählt der
 // Kunde Monatsabo, Jahresabo oder Kauf. Angelegt mit tools/polar_einrichten.py (privates Repository).
 const SHOP = {
-  // Offene Beta: Preise sichtbar, Vorabkauf aktiv. Die Kaufknöpfe werden erst klickbar,
-  // wenn der Kunde die Beta-Hinweise per Häkchen bestätigt hat (#beta-ok).
+  // Die Kaufknöpfe werden erst klickbar,
+  // wenn der Kunde die Hinweise zur automatischen Bemaßung per Häkchen bestätigt hat (#beta-ok).
   sale: true,                        // false = Preise ausblenden, keine Kaufknöpfe
   checkout: false,                   // false = Preise sichtbar, aber noch kein Kauf ("In Kürze erhältlich");
                                      // true erst, wenn Polar das Konto freigegeben hat (kein Testmodus mehr)
@@ -64,7 +64,7 @@ const SHOP = {
         a.classList.remove("btn-primary");
         a.setAttribute("aria-disabled", "true");
         if (!checkout || !url) { a.textContent = en ? "Available soon" : "In Kürze erhältlich"; a.title = ""; }
-        else a.title = en ? "Please confirm the beta notes above first" : "Bitte zuerst die Beta-Hinweise oben bestätigen";
+        else a.title = en ? "Please confirm the notes above first" : "Bitte zuerst die Hinweise oben bestätigen";
       }
     });
     small.forEach(a => {
@@ -75,7 +75,7 @@ const SHOP = {
   }
   if (ok) ok.addEventListener("change", update);
   update();
-  // Klick auf einen gesperrten Kaufknopf führt zu den Beta-Hinweisen
+  // Klick auf einen gesperrten Kaufknopf führt zu den Hinweisen
   big.concat(small).forEach(a => a.addEventListener("click", e => {
     if (a.classList.contains("disabled")) {
       e.preventDefault();
@@ -108,13 +108,13 @@ function mobileHint(dl) {
     text: "Send yourself the link and open it later on your computer:",
     mail: "Email link to me", copy: "Copy link", done: "Link copied",
     subj: "StepDraw CAD – download for Windows",
-    body: "Download the free beta on your Windows PC:\n" + url
+    body: "Download StepDraw CAD on your Windows PC:\n" + url
   } : {
     head: "StepDraw CAD läuft auf Windows-PCs.",
     text: "Schicken Sie sich den Link und öffnen Sie ihn später am Computer:",
     mail: "Link an mich senden", copy: "Link kopieren", done: "Link kopiert",
     subj: "StepDraw CAD – Download für Windows",
-    body: "Kostenlose Beta am Windows-PC herunterladen:\n" + url
+    body: "StepDraw CAD am Windows-PC herunterladen:\n" + url
   };
   const count = (path) => { try { window.goatcounter && window.goatcounter.count({path: path, event: true}); } catch (e) {} };
   const box = document.createElement("div");

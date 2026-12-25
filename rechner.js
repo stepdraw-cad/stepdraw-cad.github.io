@@ -3,7 +3,7 @@
   const f = document.getElementById("calc");
   if (!f) return;
   const en = f.dataset.lang === "en";
-  const PRICE_YEAR = 290;                                   // Jahresabo netto
+  const PRICE_YEAR = 390;                                   // Jahresabo netto
   const num = id => Math.max(0, parseFloat(document.getElementById(id).value.replace(",", ".")) || 0);
   const eur = v => en ? "€" + Math.round(v).toLocaleString("en-GB")
                       : Math.round(v).toLocaleString("de-DE") + " €";
