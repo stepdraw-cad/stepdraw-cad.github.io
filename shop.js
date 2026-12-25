@@ -31,7 +31,7 @@ const SHOP = {
     komplett_monat: "https://buy.polar.sh/polar_cl_urTOyLYRi0dDo4VDROWDj61wxQuYyuTFNC3lv4FKHJ2",
     komplett_jahr:  "https://buy.polar.sh/polar_cl_urTOyLYRi0dDo4VDROWDj61wxQuYyuTFNC3lv4FKHJ2",
   },
-  download: "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.0.0/StepDraw-Setup-1.0.0.exe",
+  download: "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/latest/download/StepDraw-Setup.exe",
   store: "",                         // Link zum Microsoft-Store-Eintrag
 };
 
