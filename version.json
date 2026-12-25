@@ -1,7 +1,7 @@
 {
  "version": "1.0.0",
  "url": "https://stepdraw.de/#download",
- "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.0.0/StepDraw-Setup.exe",
+ "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.0.0/StepDraw-Setup-1.0.0.exe",
  "sha256": "9153424596d70ecbda4c9d2694e9c49f45a1d7bfde96a85404efe9a4d765b6e3",
  "notes": "Version 1.0 – die Beta-Phase des Hauptprogramms ist abgeschlossen. Das Zusatzmodul „Werkstatt & Fertigungsplanung“ bleibt vorerst Beta und lässt sich 4 Wochen kostenlos testen, auch in der Free-Version. Neu seit 0.1.35: Oberfläche überarbeitet, alle Fenster passen auch auf kleine Laptop-Bildschirme; Automatische Bemaßung schneller; Bohrungstabelle auf eigenem Blatt bei sehr vielen Bohrungen; Baugruppen-STEP: Einzelteil wählen oder alle Teile einzeln zeichnen; mehrere Firmenvorlagen; Passmaßtabelle; Änderungsverwaltung mit Änderungstabelle; Toleranzen aus dem 3D-Modell (STEP AP242 mit PMI); DXF-Kontur in ein 3D-Modell umwandeln; Blech-Abwicklung mit Biegelinien und Biegetabelle; DWG-Export über den ODA File Converter; PDF/A; Zeichnungssprachen Französisch, Italienisch, Spanisch und Polnisch; optionale Offline-Schnittstelle für ERP/PDM. Werkstatt: Team mit Arbeitszeit und Urlaub, Auslastung, Einbuchen per NFC, Wochenplan, Auftragsbuch mit Lieferschein, Cp/Cpk im Messwerteblatt, Messschieber am Tablet. Lizenzen laufen jetzt über Polar. Wie bei jeder Automatik gilt: Bitte jede Zeichnung vor der Fertigung prüfen."
 }
