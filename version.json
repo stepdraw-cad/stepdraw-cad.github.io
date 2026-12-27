@@ -2,6 +2,6 @@
  "version": "1.1.0",
  "url": "https://stepdraw.de/#download",
  "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.1.0/StepDraw-Setup.exe",
- "sha256": "dbb503698e72012b142871bfb53e5dec7efa0394b04b174e84181843a0162d1c",
+ "sha256": "54718043d46722c64bac0389d58cd7e493de67b244f1764f933f4f97759883ed",
  "notes": "Version 1.1.0 – Geändertes Modell übernehmen: Eine neue STEP-Datei lässt sich in eine fertige Zeichnung holen. Automatische Maße werden neu berechnet, eigene Maße, Toleranzen und Texte wandern mit; ein Bericht nennt geänderte, unsichere und entfernte Maße. Eine Anleitung zeigt vorher, worauf es ankommt. Neu sind außerdem sechs kurze Hilfe-Videos mit Ton direkt im Programm (Umschalt+F1), ohne Internet. Die englische Oberfläche ist weiter übersetzt. Wie bei jeder Automatik gilt: Bitte jede Zeichnung vor der Fertigung prüfen."
 }
