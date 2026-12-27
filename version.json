@@ -1,7 +1,7 @@
 {
- "version": "1.0.1",
+ "version": "1.1.0",
  "url": "https://stepdraw.de/#download",
- "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.0.1/StepDraw-Setup.exe",
- "sha256": "61ac2c465e5534cdfc3fb3067af7ca2dbe4107e7c3913e7dd6d8d7329ee39165",
- "notes": "Version 1.0.1 – Korrektur für Frästeile: Bei mehreren gleichen Radien (z. B. 4× R8) konnte der Pfeil neben dem Bogen enden, etwa in einer Eckbohrung; er zeigt jetzt immer auf die Rundung. Bitte Zeichnungen aus 1.0.0 mit solchen Radien ansehen und bei Bedarf neu bemaßen. Außerdem weichen Schnittbuchstaben, Blickpfeile und Einzelheiten jetzt Maßen, Hinweislinien und Kanten aus – dichte Frästeile sind besser lesbar. Wie bei jeder Automatik gilt: Bitte jede Zeichnung vor der Fertigung prüfen."
+ "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.1.0/StepDraw-Setup.exe",
+ "sha256": "dbb503698e72012b142871bfb53e5dec7efa0394b04b174e84181843a0162d1c",
+ "notes": "Version 1.1.0 – Geändertes Modell übernehmen: Eine neue STEP-Datei lässt sich in eine fertige Zeichnung holen. Automatische Maße werden neu berechnet, eigene Maße, Toleranzen und Texte wandern mit; ein Bericht nennt geänderte, unsichere und entfernte Maße. Eine Anleitung zeigt vorher, worauf es ankommt. Neu sind außerdem sechs kurze Hilfe-Videos mit Ton direkt im Programm (Umschalt+F1), ohne Internet. Die englische Oberfläche ist weiter übersetzt. Wie bei jeder Automatik gilt: Bitte jede Zeichnung vor der Fertigung prüfen."
 }
