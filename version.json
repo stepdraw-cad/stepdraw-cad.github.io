@@ -1,7 +1,7 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "url": "https://stepdraw.de/#download",
- "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.1.1/StepDraw-Setup.exe",
- "sha256": "8e3329023087e0551916799288b1dd66df3e8369ba10738a4a7a815e7d53c20e",
- "notes": "Version 1.1.1 – Die englische Oberfläche ist jetzt durchgehend übersetzt. Beschädigte STEP-Dateien beenden das Programm nicht mehr, sondern werden mit einer klaren Meldung abgelehnt. Bricht das Speichern ab, bleibt die bisherige Projektdatei erhalten. Der Prüfplan aus PDF erkennt Schriftfeld und Bohrungsangaben in allen sechs Zeichnungssprachen. Dazu kommen kleinere Verbesserungen bei Excel-Ausgaben und der Werkstatt am Tablet. Wie bei jeder Automatik gilt: Bitte jede Zeichnung vor der Fertigung prüfen."
+ "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.1.2/StepDraw-Setup.exe",
+ "sha256": "8773a1009c46281f27e460ff81af6a7100a1b61da14560d75586748a321b57f9",
+ "notes": "Version 1.1.2 – Saubereres Zeichnungsbild: Maßzahlen sitzen mittig zwischen den Maßhilfslinien, Maße werden nicht mehr in das Teil gedrängt, und Beschriftungen halten Abstand zu Schnittverlauf, Kanten und fremden Linien. Bestehende Zeichnungen bleiben unverändert; für das neue Bild einmal neu bemaßen. Wie bei jeder Automatik gilt: Bitte jede Zeichnung vor der Fertigung prüfen."
 }
