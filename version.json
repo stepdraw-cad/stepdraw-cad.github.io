@@ -1,7 +1,7 @@
 {
- "version": "1.1.2",
+ "version": "1.2.0",
  "url": "https://stepdraw.de/#download",
- "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.1.2/StepDraw-Setup.exe",
- "sha256": "8773a1009c46281f27e460ff81af6a7100a1b61da14560d75586748a321b57f9",
- "notes": "Version 1.1.2 – Saubereres Zeichnungsbild: Maßzahlen sitzen mittig zwischen den Maßhilfslinien, Maße werden nicht mehr in das Teil gedrängt, und Beschriftungen halten Abstand zu Schnittverlauf, Kanten und fremden Linien. Bestehende Zeichnungen bleiben unverändert; für das neue Bild einmal neu bemaßen. Wie bei jeder Automatik gilt: Bitte jede Zeichnung vor der Fertigung prüfen."
+ "setup": "https://github.com/stepdraw-cad/stepdraw-cad.github.io/releases/download/v1.2.0/StepDraw-Setup.exe",
+ "sha256": "6457a1903bee50abd82f692df9d1eab288e787b247eaccf89fbcaa1f63228ca4",
+ "notes": "Version 1.2.0 – Werkstatt-Modul (Beta) näher am Alltag: Arbeitsgänge außer Haus (z. B. Härten, Eloxieren) mit Betrieb und Arbeitstagen, Sperrzeiten je Maschine für Wartung und Reparatur, Material mit Liefertermin je Auftrag und „Auftrag wiederholen“ mit Unterlagen und auf Wunsch gemessenen Zeiten. Der Belegungsplan und der Liefertermin rechnen alles mit; Tablet, Begleitschein und Excel zeigen es an. Dazu Teilmengen und Ausschuss am Tablet und am PC, Nachkalkulation je Auftrag (Erlös, gemeldete Zeit, Material, Ergebnis), genauere Planung laufender Arbeit und Rückfragen bei ungewöhnlichen Eingaben. Tablet mit großen Knöpfen und Eingabefeldern samt Ziffernblock für schmutzige Finger (abschaltbar). Behoben: Angebot, Auftragsbestätigung und Lieferschein laufen bei vielen Positionen vollständig über mehrere Seiten. Englische Oberfläche und Handyansicht überarbeitet."
 }
